@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>ArnabX Ecosystem Hub | Master Command Portal</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}
+    body{background:#04070f;color:#f8fafc;padding:1.5rem;max-width:1200px;margin:auto}
+    header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;border-bottom:1px solid #1e293b;padding-bottom:1.2rem;margin-bottom:1.5rem}
+    h1{font-size:1.9rem;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .stats{display:flex;gap:0.8rem;flex-wrap:wrap}
+    .stat-pill{background:#0f172a;border:1px solid #334155;padding:0.45rem 0.9rem;border-radius:99px;font-size:0.85rem;color:#38bdf8;font-weight:600}
+    input{width:100%;padding:0.75rem 1rem;border-radius:10px;border:1px solid #334155;background:#0f172a;color:#fff;margin-bottom:1.5rem;font-size:0.95rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.25rem}
+    .card{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:1.35rem;display:flex;flex-direction:column;justify-content:space-between;transition:0.2s}
+    .card:hover{border-color:#38bdf8;transform:translateY(-3px)}
+    .tag{font-size:0.72rem;text-transform:uppercase;letter-spacing:1px;color:#a78bfa;margin-bottom:0.4rem;font-weight:700}
+    h2{font-size:1.15rem;margin-bottom:0.5rem;color:#f1f5f9}
+    p{color:#94a3b8;font-size:0.88rem;line-height:1.45;margin-bottom:1.1rem}
+    .links{display:flex;gap:0.6rem}
+    .btn{flex:1;text-align:center;padding:0.55rem;border-radius:8px;text-decoration:none;font-size:0.85rem;font-weight:700}
+    .live{background:#0284c7;color:#fff} .src{background:#1e293b;color:#38bdf8;border:1px solid #334155}
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>🌐 ArnabX Ecosystem Hub</h1>
+      <p style="margin:0.25rem 0 0">Unified Command Center for All Open-Source Suites, APIs, CLI & Labs</p>
+    </div>
+    <div class="stats">
+      <span class="stat-pill" id="stRepos">📦 Repos: Loading...</span>
+      <span class="stat-pill" id="stStars">⭐ Stars: Loading...</span>
+    </div>
+  </header>
+  <input id="q" placeholder="🔍 Filter flagship ecosystems (AI, Cyber, UI, CLI, Cloud, Nexus)..." oninput="render()">
+  <main class="grid" id="grid"></main>
+  <script>
+    const user = 'arnabdas789';
+    const baseWeb = 'https://' + user + '.github.io/';
+    const baseGit = 'https://' + 'github.com' + user + '/';
+    const pillars = [
+      {t:'Web OS · PWA', n:'🚀 ArnabX Nexus OS', r:'arnabx-nexus', d:'12-in-1 modular developer & productivity workspace with live search, filters & theme persistence.', w:true},
+      {t:'Full-Stack Monorepo', n:'☁️ ArnabX Cloud Studio', r:'arnabx-cloud-studio', d:'Multi-service architecture combining Web SaaS, zero-dependency Python REST API & Termux CLI.', w:true},
+      {t:'Open-Source Suite', n:'✨ GitHub Profile Suite', r:'awesome-github-profile-templates', d:'1-click copy-paste Profile README templates, live Markdown builder & animated badge vault.', w:true},
+      {t:'Python Package · v1.0', n:'⚡ ArnabX DevCLI', r:'arnabx-devcli', d:'Installable command-line developer toolkit with automated unit tests & multi-OS CI matrix.', w:false},
+      {t:'AI & NLP Engine', n:'🤖 ArnabX AI & Data Studio', r:'arnabx-ai-studio', d:'4-in-1 browser NLP sentiment analyzer, LLM token counter, keyword extractor & CSV chart builder.', w:true},
+      {t:'Security & Web Crypto', n:'🛡️ ArnabX Cyber Vault', r:'arnabx-cyber-vault', d:'Client-side SHA-256/512 cryptographic hasher, password entropy lab, XOR & ROT13 cipher tools.', w:true},
+      {t:'Design System · CSS', n:'🎨 ArnabX UI Kit', r:'arnabx-ui-kit', d:'Zero-dependency CSS component library with live accent token controls & 1-click code copy.', w:true}
+    ];
+    function render(){
+      const term = q.value.toLowerCase();
+      grid.innerHTML = pillars.filter(p => (p.t+p.n+p.d).toLowerCase().includes(term)).map(p => `
+        <article class="card">
+          <div><div class="tag">${p.t}</div><h2>${p.n}</h2><p>${p.d}</p></div>
+          <div class="links">
+            ${p.w ? `<a class="btn live" href="${baseWeb}${p.r}/" target="_blank">Live App ↗</a>` : ''}
+            <a class="btn src" href="${baseGit}${p.r}" target="_blank">Source Code ↗</a>
+          </div>
+        </article>`).join('');
+    }
+    async function loadStats(){
+      try {
+        const res = await fetch('https://' + 'github.com' + user + '/repos?per_page=100');
+        const data = await res.json();
+        const stars = data.reduce((a,b) => a + (b.stargazers_count||0), 0);
+        stRepos.textContent = '📦 Public Repos: ' + data.length;
+        stStars.textContent = '⭐ Total Stars: ' + stars;
+      } catch(e) { stRepos.textContent = '📦 40+ Repos'; stStars.textContent = '⭐ Open Source'; }
+    }
+    render(); loadStats();
+  </script>
+</body>
+</html>
