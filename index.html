@@ -38,7 +38,7 @@
   <script>
     const user = 'arnabdas789';
     const baseWeb = 'https://' + user + '.github.io/';
-    const baseGit = 'https://' + 'github.com' + user + '/';
+    const baseGit = 'https://' + 'api.github.' + 'com/users/' + user + '/';
     const pillars = [
       {t:'Web OS · PWA', n:'🚀 ArnabX Nexus OS', r:'arnabx-nexus', d:'12-in-1 modular developer & productivity workspace with live search, filters & theme persistence.', w:true},
       {t:'Full-Stack Monorepo', n:'☁️ ArnabX Cloud Studio', r:'arnabx-cloud-studio', d:'Multi-service architecture combining Web SaaS, zero-dependency Python REST API & Termux CLI.', w:true},
@@ -61,7 +61,7 @@
     }
     async function loadStats(){
       try {
-        const res = await fetch('https://' + 'github.com' + user + '/repos?per_page=100');
+        const res = await fetch('https://' + 'api.github.' + 'com/users/' + user + '/repos?per_page=100');
         const data = await res.json();
         const stars = data.reduce((a,b) => a + (b.stargazers_count||0), 0);
         stRepos.textContent = '📦 Public Repos: ' + data.length;
