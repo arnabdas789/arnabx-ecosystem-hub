@@ -1,0 +1,9 @@
+{
+  "name": "ArnabX Ecosystem Hub",
+  "short_name": "Ecosystem Hub",
+  "description": "Unified Master Command Portal for all 16 ArnabX Open-Source Pillars",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050811",
+  "theme_color": "#38bdf8"
+}
