@@ -10,6 +10,10 @@ fetch('./telemetry.json?t=' + Date.now())
   .then(d => {
     document.getElementById('tel-stats').innerHTML = `${d.total_pillars} Active Repos &bull; ${d.total_lines_of_code.toLocaleString()} Lines of Code`;
     document.getElementById('tel-time').textContent = 'Synced: ' + new Date(d.generated_at).toLocaleString();
+    if (d.benchmarks && d.benchmarks.engines) {
+      const pills = d.benchmarks.engines.map(e => `<span style="background:#161b22;border:1px solid #30363d;padding:2px 8px;border-radius:12px;color:#7ee787;font-size:11px;">${e.engine}: <b>${e.metric}</b></span>`).join(' ');
+      document.getElementById('arnabx-telemetry-bar').insertAdjacentHTML('beforeend', `<div style="width:100%;margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;">${pills}</div>`);
+    }
   })
   .catch(() => { document.getElementById('tel-stats').textContent = 'Telemetry Offline'; });
 </script>
