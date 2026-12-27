@@ -913,5 +913,31 @@
       "commit": "824943e",
       "last_msg": "docs: standardize ecosystem README & live badges"
     }
-  ]
+  ],
+  "benchmarks": {
+    "device": "Android ARM64 Termux",
+    "total_wall_ms": 1252.54,
+    "engines": [
+      {
+        "engine": "IEEE 802.3 CRC-32",
+        "metric": "13638.3 MB/s",
+        "time_ms": 9.17
+      },
+      {
+        "engine": "1D Kalman Sensor Filter",
+        "metric": "1.24M steps/s",
+        "time_ms": 403.73
+      },
+      {
+        "engine": "Matrix Eigen Power Solver",
+        "metric": "1540 iters/s",
+        "time_ms": 973.86
+      },
+      {
+        "engine": "Dijkstra Shortest-Path",
+        "metric": "1094 graphs/s",
+        "time_ms": 228.53
+      }
+    ]
+  }
 }
