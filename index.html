@@ -1,0 +1,16 @@
+
+<!-- ArnabX Live Telemetry Widget -->
+<div id="arnabx-telemetry-bar" style="background:#0d1117;border:1px solid #30363d;color:#58a6ff;padding:10px 16px;border-radius:8px;margin:12px auto;max-width:900px;font-family:monospace;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+  <span>⚡ <b>LIVE TELEMETRY:</b> <span id="tel-stats">Loading ecosystem metrics...</span></span>
+  <span id="tel-time" style="color:#8b949e;"></span>
+</div>
+<script>
+fetch('./telemetry.json?t=' + Date.now())
+  .then(r => r.json())
+  .then(d => {
+    document.getElementById('tel-stats').innerHTML = `${d.total_pillars} Active Repos &bull; ${d.total_lines_of_code.toLocaleString()} Lines of Code`;
+    document.getElementById('tel-time').textContent = 'Synced: ' + new Date(d.generated_at).toLocaleString();
+  })
+  .catch(() => { document.getElementById('tel-stats').textContent = 'Telemetry Offline'; });
+</script>
+
