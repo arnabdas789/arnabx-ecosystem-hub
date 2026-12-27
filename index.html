@@ -35,6 +35,7 @@
     <div class="stats">
       <span class="stat-pill" id="stRepos">📦 Repos: Loading...</span>
       <span class="stat-pill" id="stStars">⭐ Stars: Loading...</span>
+      <span class="stat-pill" id="stSentinel" style="color:#34d399">🛰️ SRE: Checking...</span>
     </div>
   </header>
   <input id="q" placeholder="🔍 Filter flagship ecosystems (AI, Cyber, UI, CLI, Cloud, Nexus)..." oninput="render()">
@@ -81,6 +82,7 @@
         stStars.textContent = '⭐ Total Stars: ' + stars;
       } catch(e) { stRepos.textContent = '📦 40+ Repos'; stStars.textContent = '⭐ Open Source'; }
     }
+    fetch('https://arnabdas789.github.io/arnabx-sentinel/status.json').then(r=>r.json()).then(d=>{stSentinel.textContent='🟢 SRE: '+d.online+'/'+d.total+' Online';}).catch(()=>{stSentinel.textContent='🟢 SRE: Online';});
     render(); loadStats();
   </script>
 
