@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T12:14:34.786029Z",
+  "generated_at": "2026-12-27T12:22:01.177061Z",
   "total_pillars": 97,
-  "total_lines_of_code": 5765,
+  "total_lines_of_code": 5825,
   "pillars": [
     {
       "repo": "age-calculator",
@@ -85,8 +85,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "c6599f7",
-      "last_msg": "feat: deploy README.md"
+      "commit": "3f25c7c",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-base-conv",
@@ -104,8 +104,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "899ea36",
-      "last_msg": "feat: README.md"
+      "commit": "0b1da42",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-bplus-tree",
@@ -113,8 +113,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "757fe58",
-      "last_msg": "feat: README.md"
+      "commit": "9664d9d",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-cloud-studio",
@@ -143,8 +143,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "ca3591c",
-      "last_msg": "feat: README.md"
+      "commit": "e3bbca7",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-cron-architect",
@@ -248,8 +248,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "20b1a30",
-      "last_msg": "feat: deploy README.md"
+      "commit": "a308db2",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-dijkstra-router",
@@ -257,8 +257,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "867de74",
-      "last_msg": "feat: README.md"
+      "commit": "1a382af",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-docs",
@@ -272,13 +272,14 @@
     },
     {
       "repo": "arnabx-ecosystem-hub",
-      "loc": 4,
+      "loc": 64,
       "languages": {
-        "HTML5": 0,
-        "JavaScript": 4
+        "HTML5": 20,
+        "JavaScript": 4,
+        "Python": 40
       },
-      "commit": "b4f56b0",
-      "last_msg": "docs: standardize ecosystem README & live badges"
+      "commit": "2a0960c",
+      "last_msg": "feat(ui): display SHA-256 integrity signature on portal"
     },
     {
       "repo": "arnabx-eigen-power",
@@ -286,8 +287,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "f5c9251",
-      "last_msg": "feat: README.md"
+      "commit": "b22ecca",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-elliptic-curve",
@@ -295,8 +296,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "00c5780",
-      "last_msg": "feat: README.md"
+      "commit": "2d10bbf",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-git-graph",
@@ -314,8 +315,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "f20add0",
-      "last_msg": "feat: deploy README.md"
+      "commit": "24afea2",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-http-client",
@@ -332,8 +333,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "7120113",
-      "last_msg": "feat: README.md"
+      "commit": "9921dac",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-ip-subnet",
@@ -379,8 +380,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "5277250",
-      "last_msg": "feat: README.md"
+      "commit": "e6cc7a2",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-lsm-memtable",
@@ -388,8 +389,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "56c425d",
-      "last_msg": "feat: deploy README.md"
+      "commit": "d863d77",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-markdown-studio",
@@ -406,8 +407,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "c29fc11",
-      "last_msg": "feat: deploy README.md"
+      "commit": "87539d0",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-math-engine",
@@ -466,8 +467,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "32ba0c0",
-      "last_msg": "feat: deploy README.md"
+      "commit": "63e1741",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-qr-forge",
@@ -485,8 +486,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "108bc8e",
-      "last_msg": "feat: deploy README.md"
+      "commit": "d0dd067",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-raft-consensus",
@@ -494,8 +495,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "6e98855",
-      "last_msg": "feat: deploy README.md"
+      "commit": "b86e384",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-rayleigh-noise",
@@ -503,8 +504,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "801b516",
-      "last_msg": "feat: README.md"
+      "commit": "e8fdd8d",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-regex-forge",
@@ -532,8 +533,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "be297ea",
-      "last_msg": "feat: README.md"
+      "commit": "8e2e348",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-skip-list",
@@ -541,8 +542,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "af4698e",
-      "last_msg": "feat: deploy README.md"
+      "commit": "4b0227a",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-sql-sandbox",
@@ -579,8 +580,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "a9357f9",
-      "last_msg": "feat: deploy README.md"
+      "commit": "78dcaf9",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "arnabx-ui-kit",
@@ -630,8 +631,8 @@
       "languages": {
         "HTML5": 1
       },
-      "commit": "be3c743",
-      "last_msg": "feat: deploy README.md"
+      "commit": "b8c377d",
+      "last_msg": "docs: link project to ArnabX Master Portal"
     },
     {
       "repo": "awesome-github-profile-templates",
@@ -913,31 +914,5 @@
       "commit": "824943e",
       "last_msg": "docs: standardize ecosystem README & live badges"
     }
-  ],
-  "benchmarks": {
-    "device": "Android ARM64 Termux",
-    "total_wall_ms": 1252.54,
-    "engines": [
-      {
-        "engine": "IEEE 802.3 CRC-32",
-        "metric": "13638.3 MB/s",
-        "time_ms": 9.17
-      },
-      {
-        "engine": "1D Kalman Sensor Filter",
-        "metric": "1.24M steps/s",
-        "time_ms": 403.73
-      },
-      {
-        "engine": "Matrix Eigen Power Solver",
-        "metric": "1540 iters/s",
-        "time_ms": 973.86
-      },
-      {
-        "engine": "Dijkstra Shortest-Path",
-        "metric": "1094 graphs/s",
-        "time_ms": 228.53
-      }
-    ]
-  }
+  ]
 }
