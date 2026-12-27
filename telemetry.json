@@ -1,0 +1,917 @@
+{
+  "generated_at": "2026-12-27T12:14:34.786029Z",
+  "total_pillars": 97,
+  "total_lines_of_code": 5765,
+  "pillars": [
+    {
+      "repo": "age-calculator",
+      "loc": 4,
+      "languages": {
+        "HTML5": 4
+      },
+      "commit": "ef6de35",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "ai-chatbot",
+      "loc": 90,
+      "languages": {
+        "HTML5": 90
+      },
+      "commit": "6dcc6f5",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnab78",
+      "loc": 1808,
+      "languages": {
+        "HTML5": 1798,
+        "Python": 10
+      },
+      "commit": "2dba992",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabdas789",
+      "loc": 650,
+      "languages": {
+        "HTML5": 311,
+        "Python": 339
+      },
+      "commit": "5d76df3",
+      "last_msg": "chore: upgrade checkout action to v5"
+    },
+    {
+      "repo": "arnabdas789.github.io",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "11df2a4",
+      "last_msg": "chore: add MIT LICENSE"
+    },
+    {
+      "repo": "arnabx-ai-studio",
+      "loc": 91,
+      "languages": {
+        "HTML5": 87,
+        "JavaScript": 4
+      },
+      "commit": "8b9a541",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-algo-lab",
+      "loc": 90,
+      "languages": {
+        "HTML5": 90
+      },
+      "commit": "2d2fe3d",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-arch-lab",
+      "loc": 94,
+      "languages": {
+        "HTML5": 90,
+        "JavaScript": 4
+      },
+      "commit": "3aeab17",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-astar-heuristic",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "c6599f7",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-base-conv",
+      "loc": 2,
+      "languages": {
+        "HTML5": 1,
+        "JavaScript": 1
+      },
+      "commit": "9bae93e",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-bezier-spline",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "899ea36",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-bplus-tree",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "757fe58",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-cloud-studio",
+      "loc": 58,
+      "languages": {
+        "HTML5": 45,
+        "JavaScript": 4,
+        "Python": 9
+      },
+      "commit": "3458067",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-color-studio",
+      "loc": 25,
+      "languages": {
+        "HTML5": 23,
+        "JavaScript": 2
+      },
+      "commit": "24e9608",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-crc32-hardware",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "ca3591c",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-cron-architect",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "f087180",
+      "last_msg": "fix: resolve JS newline escaping"
+    },
+    {
+      "repo": "arnabx-cron-studio",
+      "loc": 2,
+      "languages": {
+        "HTML5": 1,
+        "JavaScript": 1
+      },
+      "commit": "454e73b",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-crypto-vault",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "99d3758",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-css-alchemy",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "062ff8d",
+      "last_msg": "fix: live API endpoint & JS rendering"
+    },
+    {
+      "repo": "arnabx-cyber-vault",
+      "loc": 94,
+      "languages": {
+        "HTML5": 90,
+        "JavaScript": 4
+      },
+      "commit": "0ff8a26",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-data-forge",
+      "loc": 100,
+      "languages": {
+        "HTML5": 96,
+        "JavaScript": 4
+      },
+      "commit": "47c6152",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-devcli",
+      "loc": 92,
+      "languages": {
+        "Python": 92
+      },
+      "commit": "d5037e0",
+      "last_msg": "feat: add unified ArnabX v3.0 master CLI"
+    },
+    {
+      "repo": "arnabx-devlog",
+      "loc": 73,
+      "languages": {
+        "HTML5": 32,
+        "JavaScript": 4,
+        "Python": 37
+      },
+      "commit": "2d2d930",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-devops-cockpit",
+      "loc": 95,
+      "languages": {
+        "HTML5": 91,
+        "JavaScript": 4
+      },
+      "commit": "9a19c51",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-devtools",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "38f036e",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-diffie-hellman",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "20b1a30",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-dijkstra-router",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "867de74",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-docs",
+      "loc": 61,
+      "languages": {
+        "HTML5": 57,
+        "JavaScript": 4
+      },
+      "commit": "7227a08",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-ecosystem-hub",
+      "loc": 4,
+      "languages": {
+        "HTML5": 0,
+        "JavaScript": 4
+      },
+      "commit": "b4f56b0",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-eigen-power",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "f5c9251",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-elliptic-curve",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "00c5780",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-git-graph",
+      "loc": 20,
+      "languages": {
+        "HTML5": 18,
+        "JavaScript": 2
+      },
+      "commit": "94848a3",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-hamming-ecc",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "f20add0",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-http-client",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "e7836f7",
+      "last_msg": "fix: live API endpoint & JS rendering"
+    },
+    {
+      "repo": "arnabx-huffman-tree",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "7120113",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-ip-subnet",
+      "loc": 2,
+      "languages": {
+        "HTML5": 1,
+        "JavaScript": 1
+      },
+      "commit": "20e8c9c",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-json-studio",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "7be9c58",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-jwt-auditor",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "a45606a",
+      "last_msg": "fix: resolve JS newline escaping"
+    },
+    {
+      "repo": "arnabx-jwt-lab",
+      "loc": 11,
+      "languages": {
+        "HTML5": 9,
+        "JavaScript": 2
+      },
+      "commit": "8802ec5",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-kalman-filter",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "5277250",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-lsm-memtable",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "56c425d",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-markdown-studio",
+      "loc": 7,
+      "languages": {
+        "HTML5": 7
+      },
+      "commit": "049e492",
+      "last_msg": "fix: live API endpoint & JS rendering"
+    },
+    {
+      "repo": "arnabx-markov-decision",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "c29fc11",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-math-engine",
+      "loc": 22,
+      "languages": {
+        "HTML5": 20,
+        "JavaScript": 2
+      },
+      "commit": "104b196",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-md-studio",
+      "loc": 11,
+      "languages": {
+        "HTML5": 9,
+        "JavaScript": 2
+      },
+      "commit": "4195576",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-nexus",
+      "loc": 172,
+      "languages": {
+        "HTML5": 149,
+        "JavaScript": 7,
+        "CSS3": 16
+      },
+      "commit": "947e8f7",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-parser-lab",
+      "loc": 79,
+      "languages": {
+        "HTML5": 75,
+        "JavaScript": 4
+      },
+      "commit": "0c5b37c",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-perf-lab",
+      "loc": 20,
+      "languages": {
+        "HTML5": 18,
+        "JavaScript": 2
+      },
+      "commit": "ad579a8",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-qr-decomposition",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "32ba0c0",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-qr-forge",
+      "loc": 2,
+      "languages": {
+        "HTML5": 1,
+        "JavaScript": 1
+      },
+      "commit": "cb351aa",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-qubit-bloch",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "108bc8e",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-raft-consensus",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "6e98855",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-rayleigh-noise",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "801b516",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-regex-forge",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "72f4500",
+      "last_msg": "fix: resolve JS newline escaping"
+    },
+    {
+      "repo": "arnabx-sentinel",
+      "loc": 84,
+      "languages": {
+        "HTML5": 33,
+        "Python": 47,
+        "JavaScript": 4
+      },
+      "commit": "73e720c",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-simplex-solver",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "be297ea",
+      "last_msg": "feat: README.md"
+    },
+    {
+      "repo": "arnabx-skip-list",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "af4698e",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-sql-sandbox",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "f8bdddd",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-svg-forge",
+      "loc": 11,
+      "languages": {
+        "HTML5": 9,
+        "JavaScript": 2
+      },
+      "commit": "5ae972e",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-time-zone",
+      "loc": 10,
+      "languages": {
+        "HTML5": 8,
+        "JavaScript": 2
+      },
+      "commit": "609b594",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-token-bucket",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "a9357f9",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "arnabx-ui-kit",
+      "loc": 69,
+      "languages": {
+        "HTML5": 59,
+        "JavaScript": 4,
+        "CSS3": 6
+      },
+      "commit": "5faf541",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-uuid-lab",
+      "loc": 2,
+      "languages": {
+        "HTML5": 1,
+        "JavaScript": 1
+      },
+      "commit": "c34161b",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-webhook-lab",
+      "loc": 106,
+      "languages": {
+        "HTML5": 81,
+        "JavaScript": 4,
+        "Python": 21
+      },
+      "commit": "a995235",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-yaml-json",
+      "loc": 2,
+      "languages": {
+        "HTML5": 1,
+        "JavaScript": 1
+      },
+      "commit": "4f72c6f",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "arnabx-zero-knowledge",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "be3c743",
+      "last_msg": "feat: deploy README.md"
+    },
+    {
+      "repo": "awesome-github-profile-templates",
+      "loc": 44,
+      "languages": {
+        "HTML5": 40,
+        "JavaScript": 4
+      },
+      "commit": "f93cb65",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "bmi-calculator",
+      "loc": 28,
+      "languages": {
+        "HTML5": 28
+      },
+      "commit": "aac45e9",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "calculator",
+      "loc": 16,
+      "languages": {
+        "HTML5": 16
+      },
+      "commit": "7091d9e",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "code-editor-pro",
+      "loc": 90,
+      "languages": {
+        "HTML5": 90
+      },
+      "commit": "29d4e3a",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "color-picker",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "43a194c",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "dice-roller",
+      "loc": 4,
+      "languages": {
+        "HTML5": 4
+      },
+      "commit": "6787f12",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "digital-clock",
+      "loc": 20,
+      "languages": {
+        "HTML5": 20
+      },
+      "commit": "01096e5",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "expense-dashboard",
+      "loc": 90,
+      "languages": {
+        "HTML5": 90
+      },
+      "commit": "ad500f7",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "expense-tracker",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "c5d85cd",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "file-converter",
+      "loc": 90,
+      "languages": {
+        "HTML5": 90
+      },
+      "commit": "08f5d85",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "github-readme-generator",
+      "loc": 21,
+      "languages": {
+        "HTML5": 21
+      },
+      "commit": "6b8ca68",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "image-editor",
+      "loc": 90,
+      "languages": {
+        "HTML5": 90
+      },
+      "commit": "8473ab1",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "kanban-task-manager",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "083f598",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "markdown-editor-pro",
+      "loc": 35,
+      "languages": {
+        "HTML5": 35
+      },
+      "commit": "9ab933f",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "music-player",
+      "loc": 90,
+      "languages": {
+        "HTML5": 90
+      },
+      "commit": "e0da3a3",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "nexus-dev-command-center",
+      "loc": 464,
+      "languages": {
+        "HTML5": 464
+      },
+      "commit": "6442653",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "notes-app",
+      "loc": 26,
+      "languages": {
+        "HTML5": 26
+      },
+      "commit": "00c91e7",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "password-generator",
+      "loc": 30,
+      "languages": {
+        "HTML5": 30
+      },
+      "commit": "51fbe22",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "password-manager",
+      "loc": 90,
+      "languages": {
+        "HTML5": 90
+      },
+      "commit": "61fa0e6",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "pomodoro-timer",
+      "loc": 37,
+      "languages": {
+        "HTML5": 37
+      },
+      "commit": "e1a2d3f",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "qr-code-generator",
+      "loc": 90,
+      "languages": {
+        "HTML5": 90
+      },
+      "commit": "300fae7",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "quiz-app",
+      "loc": 32,
+      "languages": {
+        "HTML5": 32
+      },
+      "commit": "320c9c0",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "quote-generator",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "dda7bde",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "rock-paper-scissors",
+      "loc": 5,
+      "languages": {
+        "HTML5": 5
+      },
+      "commit": "c60f320",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "snake-game",
+      "loc": 23,
+      "languages": {
+        "HTML5": 23
+      },
+      "commit": "f1a1e4d",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "stopwatch",
+      "loc": 1,
+      "languages": {
+        "HTML5": 1
+      },
+      "commit": "f63c772",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "tic-tac-toe",
+      "loc": 36,
+      "languages": {
+        "HTML5": 36
+      },
+      "commit": "4f8813b",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "todo-app",
+      "loc": 31,
+      "languages": {
+        "HTML5": 31
+      },
+      "commit": "ed8e136",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "typing-speed-test",
+      "loc": 5,
+      "languages": {
+        "HTML5": 5
+      },
+      "commit": "3ed0542",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "unit-converter",
+      "loc": 5,
+      "languages": {
+        "HTML5": 5
+      },
+      "commit": "6057db5",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    },
+    {
+      "repo": "weather-app",
+      "loc": 174,
+      "languages": {
+        "HTML5": 174
+      },
+      "commit": "824943e",
+      "last_msg": "docs: standardize ecosystem README & live badges"
+    }
+  ]
+}
